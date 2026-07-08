@@ -1,0 +1,16 @@
+_a = 10
+_b = 5
+if _a > _b goto L1
+goto L2
+L1 : t1 = _b * 2
+t2 = _a + t1
+_c = t2
+L4 : if _c >= 20 goto L6
+goto L5
+L6 : t3 = _c - 1
+_c = t3
+goto L4
+L5 : goto L3
+L2 : t4 = _b + 1
+_c = t4
+L3 : 

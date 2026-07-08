@@ -1,0 +1,14 @@
+L2 : if a_ > b_ goto L3
+goto L1
+L3 : if c_ != d_ goto L4
+goto L5
+L4 : t1 = x_ + y_
+t2 = t1 - z_
+u_ = t2
+z_ = 20
+goto L2
+L5 : t3 = x_ / y_
+t4 = t3 * z_
+v_ = t4
+goto L2
+L1 : 

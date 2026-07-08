@@ -1,0 +1,6 @@
+﻿  Source.cpp
+C:\Users\Faizan Shabir\Desktop\semester 6 clear\CC clear\CC phase 1\CC_Phase1\CC_Phase1\Source.cpp(60,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Faizan Shabir\Desktop\semester 6 clear\CC clear\CC phase 1\CC_Phase1\CC_Phase1\Source.cpp(41,53): warning C4101: 'e': unreferenced local variable
+C:\Users\Faizan Shabir\Desktop\semester 6 clear\CC clear\CC phase 1\CC_Phase1\CC_Phase1\Source.cpp(88,53): warning C4101: 'e': unreferenced local variable
+C:\Users\Faizan Shabir\Desktop\semester 6 clear\CC clear\CC phase 1\CC_Phase1\CC_Phase1\Source.cpp(112,19): warning C4244: 'initializing': conversion from 'std::streamsize' to 'int', possible loss of data
+  CC_Phase1.vcxproj -> C:\Users\Faizan Shabir\Desktop\semester 6 clear\CC clear\CC phase 1\CC_Phase1\x64\Debug\CC_Phase1.exe

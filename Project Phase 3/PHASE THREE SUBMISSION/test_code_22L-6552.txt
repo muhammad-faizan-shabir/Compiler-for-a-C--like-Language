@@ -1,0 +1,5 @@
+while ( a_ > b_ )
+     Agar ( c_ != d_ )
+          u_ := x_ * y_ + z_::
+     Wagarna
+          v_ := x_ / y_ - z_::

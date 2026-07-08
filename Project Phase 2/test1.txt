@@ -1,0 +1,17 @@
+<keyword, Adadi>
+<keyword, Marqazi>
+<punctuation, {>
+<keyword, Adadi>
+<identifier, 1>
+<punctuation, )>
+<punctuation, )>
+<keyword, Adadi>
+<identifier, 2>
+<punctuation, ::>
+<keyword, Ashriya>
+<identifier, 3>
+<punctuation, ::>
+<keyword, Ashriya>
+<identifier, 4>
+<punctuation, ::>
+<punctuation, }>

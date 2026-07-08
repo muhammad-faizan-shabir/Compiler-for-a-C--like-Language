@@ -1,0 +1,3 @@
+You are required to add translation rules to your LL(1) Grammar as part of your assignment. A subset of the grammar
+has been provided; kindly use only that portion for writing your translation scheme. Once done, upload your solution
+here. Please note that handwritten solutions are also acceptable. Make sure to submit it before the deadline!

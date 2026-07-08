@@ -1,0 +1,20 @@
+A −> E identifier ( B ) M
+B −> C | B , C
+C −> E identifier
+D −> E F ::
+E −> Adadi | Ashriya | Harf | Matn | Mantiqi
+F −> identifier , F | identifier
+G −> H | J | O :: | K | M | D | ::
+H −> for ( O :: I :: I ) G
+I −> O | ⋀
+J −> while ( O ) G
+K −> Agar ( O ) G L
+L −> Wagarna G | ⋀
+M −> { N }
+N −> N G | ⋀
+O −> identifier : = O | P
+P −> P Q R | R
+Q −> == | < | > | <= | >= | ! = | <>
+R −> R + S | R − S | S
+S −> S * T | S / T | T
+T −> ( O )| identifier| number

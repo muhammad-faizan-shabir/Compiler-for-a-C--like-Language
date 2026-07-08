@@ -1,0 +1,24 @@
+{      
+      while(a_ < b_)
+      {
+            Agar (c_ != d_)
+                u_ := num_1 * num_2 + num_3 / num_4 - num_5 ::
+            Wagarna
+                v_ := num_1 / num_2 - num_3_ + num_4 * num_5 ::
+            
+            a_ = a_ + 1 ::
+      }
+      
+      Agar (e_ == f_)
+      {
+            g_ := 10 ::
+
+            while(g_ >= 0)
+            {
+                  a_ := b_ + c_ * d_ ::
+                  g_ := g_ - 1 ::
+            }
+
+            g_ := a_ ::
+      }            
+}

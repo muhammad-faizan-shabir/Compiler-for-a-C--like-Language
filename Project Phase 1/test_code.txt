@@ -1,0 +1,24 @@
+Adadi Marqazi ()
+{
+long num1 = 200 :: // single line comment 1
+Adadi _num = 10 ::
+/*
+multi line
+comment 1
+*/
+Ashriya num_ = -10.5E+12 ::
+Ashriya n_umber = +9. ::
+Harf cou_se = "c" :
+output< num_ ::   // single line comment 2
+Matn course_ = "Compiler Construction" ::
+/*
+multi line
+comment 2
+*/
+Mantiqi _flag = True ::
+Agar ( _flag )
+output<- "Ok" ::
+Wagarna
+input-> _num ::
+Wapas 0 ::
+}

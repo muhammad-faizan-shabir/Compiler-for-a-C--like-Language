@@ -1,0 +1,1 @@
+Note: I have simplified the rules, and you are free to adjust them if needed to handle additional counter examples.

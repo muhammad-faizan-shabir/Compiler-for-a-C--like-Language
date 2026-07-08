@@ -1,0 +1,4 @@
+﻿  rules.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\include\filesystem(13): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\Faizan Shabir\Desktop\CC Phase 3\CC Phase 2\rules.cpp(84): warning C4715: 'getToken': not all control paths return a value
+  CC Phase 2.vcxproj -> C:\Users\Faizan Shabir\Desktop\CC Phase 3\x64\Debug\CC Phase 2.exe

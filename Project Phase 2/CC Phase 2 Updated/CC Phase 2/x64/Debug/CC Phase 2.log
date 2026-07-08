@@ -1,0 +1,5 @@
+﻿  Source.cpp
+  rules.cpp
+  Generating Code...
+C:\Users\Faizan Shabir\Desktop\CC Phase 2\CC Phase 2\rules.cpp(67): warning C4715: 'getToken': not all control paths return a value
+  CC Phase 2.vcxproj -> C:\Users\Faizan Shabir\Desktop\CC Phase 2\x64\Debug\CC Phase 2.exe

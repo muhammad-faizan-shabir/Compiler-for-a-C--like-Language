@@ -1,0 +1,22 @@
+Adadi Marqazi (Harf ch_1,Matn str_1)
+{
+    Ashriya a_, b_ , c_ 
+    a_ := 2.0 ::
+    b_ := 3.0 ::
+    c_ := 4.0 ::
+    
+    Adadi i_ ::
+    i_ := 0 ::
+
+    Agar(a_ > 2.0)
+        a_ := a_ * b_ / c_ + b_ - a_ ::
+    Wagarna
+        while(i_ < 10)
+            i_ := i_ + 1 ::
+
+    for(i_:= 10 :: i_ > 0 ::)
+        i_ := i_ - 1 :: 
+
+    Agar(c_ == 4.0)
+        c_ := c_ + a_ - b_ * b_ / a_ ::
+}

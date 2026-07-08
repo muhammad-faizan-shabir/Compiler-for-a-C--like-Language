@@ -1,0 +1,26 @@
+Function −> Type identifier (ArgList ) CompoundStmt
+ArgList -> Arg B’
+B’ -> , Arg ArgList | ^
+Arg −> Type identifier
+Declaration −> Type IdentList ::
+Type −> Adadi | Ashriya | Harf | Matn | Mantiqi
+IdentList −> identifier W
+W -> , IdentList | ^
+Stmt −> ForStmt | WhileStmt | Expr :: | IfStmt | CompoundStmt | Declaration | ::
+ForStmt −> for (Expr :: OptExpr :: OptExpr ) Stmt
+OptExpr −> Expr | ⋀
+WhileStmt−> while (Expr ) Stmt
+IfStmt −> Agar (Expr ) Stmt ElsePart
+ElsePart −> Wagarna Stmt | ⋀
+CompoundStmt −> { StmtList }
+StmtList ->  N’
+N’ -> Stmt N’ | ^
+Expr −> identifier : = Expr | Rvalue 
+Rvalue -> Mag P’
+P’ -> Compare Mag P’ | ^
+Compare −> == | < | > | <= | >= | ! = | <>
+Mag -> Term R’
+R’ -> + Term R’ | - Term R’ | ^ 
+Term -> Factor S’
+S’ -> * Factor S’ | / Factor S’ | ^
+Factor −> (Expr )| identifier| number

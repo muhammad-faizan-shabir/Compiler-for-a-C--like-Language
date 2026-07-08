@@ -1,0 +1,9 @@
+letter -> [a-z] | [A-Z]
+underscore -> _
+digit -> [0-9]
+
+identifier -> (underscore)(letter | underscore | digit)* | (letter)(letter | underscore | digit)*(underscore)(letter | underscore | digit)*
+
+number -> [+-]?digit+(\.digit+)?(E[+-]?digit+)?
+
+punctuation -> [ | { | ( | ) | } | ] , ::
